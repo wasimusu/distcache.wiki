@@ -3,7 +3,7 @@
 Distcache is a open-source distributed in-memory cache and database. 
 
 ### About
-* [Overview](https://github.com/wasimusu/distcache/wiki)
+* [Overview](https://github.com/wasimusu/distcache/wiki/Overview)
 
 ### Getting started
 * Installing

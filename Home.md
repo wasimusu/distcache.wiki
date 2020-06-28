@@ -20,4 +20,4 @@ pip install distcache
 * Example Usage: Minimize expensive compute operations
 
 ### Development
-* Contributing
+* [Contributing](https://github.com/wasimusu/distcache/blob/master/contributing.md)

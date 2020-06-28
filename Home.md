@@ -7,6 +7,10 @@ Distcache is a open-source distributed in-memory cache and database.
 
 ### Getting started
 * Installing
+```
+pip install distcache
+```
+
 * Tutorial
 
 ### Usage
